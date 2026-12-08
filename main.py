@@ -8,9 +8,9 @@ Python standard library only, deterministic, no network access.
 import os
 
 PREDICTION = (
-    "By December 2027, AI agents will execute more than half of all trades "
-    "on Uniswap, and the single highest-earning wallet on the DEX will be "
-    "an agent, not a human."
+    "By December 2027, AI agents will execute over 70% of Uniswap's "
+    "trading volume, and the single highest-earning wallet on the DEX "
+    "will be an agent, not a human."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
